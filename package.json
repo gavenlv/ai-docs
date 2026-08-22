@@ -1,0 +1,24 @@
+{
+  "name": "ai-docs",
+  "version": "1.0.0",
+  "description": "> 一套面向 0 基础的完整 AI 教程体系：零基础 → 初级 → 中级 → 高级 → 专家 → 项目实战。 > 学完即可达到 AI 专家级别，具备通过专家考试与面试的能力。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gavenlv/ai-docs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gavenlv/ai-docs/issues"
+  },
+  "homepage": "https://github.com/gavenlv/ai-docs#readme",
+  "dependencies": {
+    "jsdom": "^29.1.1",
+    "mermaid": "^11.17.0"
+  }
+}
