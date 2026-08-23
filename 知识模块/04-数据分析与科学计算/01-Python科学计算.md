@@ -1,7 +1,7 @@
-# 04 · Python 科学计算：NumPy / Pandas / Matplotlib
+# 01 · Python 科学计算：NumPy / Pandas / Matplotlib
 
 > **本章目标**：掌握 AI 数据处理的"三驾马车"，能独立完成数据分析全流程
-> **前置要求**：完成 03 Python 基础
+> **前置要求**：完成 03 模块（Python 编程基础）
 > **预计时长**：1 周
 > **配套代码**：`知识模块/04-数据分析与科学计算/code/`
 

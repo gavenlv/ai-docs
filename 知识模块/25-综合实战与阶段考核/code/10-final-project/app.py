@@ -1,4 +1,4 @@
-"""02-中级 · 第 10 章综合实战：企业制度问答机器人（RAG + FastAPI）
+"""25 模块 02 章综合实战：企业制度问答机器人（RAG + FastAPI）
 运行：
   1. pip install fastapi uvicorn langchain langchain-community chromadb \
              sentence-transformers jieba rank_bm25 openai

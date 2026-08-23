@@ -1,6 +1,6 @@
 """
 CIFAR-10 图像分类（PyTorch 完整流程：增强/训练/评估/保存/加载）
-所属章节：01-初级 / 06-PyTorch入门
+所属章节：07 模块 02 章（PyTorch入门）
 运行环境：Python 3.10+
 依赖：torch, torchvision（首次运行自动下载数据约 170MB）
 

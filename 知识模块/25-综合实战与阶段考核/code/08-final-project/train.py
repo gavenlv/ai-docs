@@ -1,6 +1,6 @@
 """
 train.py - 贷款违约预测（训练部分）
-所属章节：01-初级 / 08-初级综合实战
+所属章节：25 模块 01 章（初级综合实战）
 运行环境：Python 3.10+
 依赖：numpy, pandas, scikit-learn, xgboost, joblib
 

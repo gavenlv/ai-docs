@@ -1,4 +1,4 @@
-"""02-中级 · 第 9 章配套代码：FastAPI 模型服务（贷款违约预测示例）
+"""16 模块 01 章配套代码：FastAPI 模型服务（贷款违约预测示例）
 运行：pip install fastapi uvicorn scikit-learn joblib
       uvicorn app:app --host 0.0.0.0 --port 8000 --workers 4
 测试：浏览器打开 http://localhost:8000/docs

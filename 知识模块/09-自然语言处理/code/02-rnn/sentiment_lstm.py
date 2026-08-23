@@ -1,4 +1,4 @@
-"""02-中级 · 第 2 章配套代码：LSTM 文本情感分析（IMDB）
+"""09 模块 01 章配套代码：LSTM 文本情感分析（IMDB）
 运行：pip install torch datasets
 约 5 分钟（CPU）训练到 ~85% 准确率。
 """

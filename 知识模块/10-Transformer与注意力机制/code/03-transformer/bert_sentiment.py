@@ -1,4 +1,4 @@
-"""02-中级 · 第 3 章配套代码：BERT 情感分类（Hugging Face）
+"""10 模块 01 章配套代码：BERT 情感分类（Hugging Face）
 运行：pip install transformers datasets accelerate
 GPU 上 2 epoch 约 5 分钟，测试准确率 ~93%。
 """

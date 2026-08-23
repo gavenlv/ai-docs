@@ -1,5 +1,5 @@
 # LoRA 核心层最小实现（纯 PyTorch）
-# 配套 04-专家/08 章 5.4 节：从零复现 LoRA 的核心机制
+# 配套 23 模块 01 章 5.4 节：从零复现 LoRA 的核心机制
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

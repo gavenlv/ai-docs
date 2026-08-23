@@ -1,6 +1,6 @@
 """
 app.py - 贷款违约预测 API
-所属章节：01-初级 / 08-初级综合实战
+所属章节：25 模块 01 章（初级综合实战）
 依赖：fastapi, uvicorn, joblib, pandas
 前置：先运行 train.py 生成 loan_model.joblib
 

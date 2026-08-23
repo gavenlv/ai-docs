@@ -1,4 +1,4 @@
-"""02-中级 · 第 4 章配套代码：语义检索 pipeline
+"""09 模块 02 章配套代码：语义检索 pipeline
 运行：pip install sentence-transformers faiss-cpu
 """
 from sentence_transformers import SentenceTransformer

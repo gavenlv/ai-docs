@@ -1,4 +1,4 @@
-"""02-中级 · 第 8 章配套代码：Function Calling（工具调用）
+"""15 模块 01 章配套代码：Function Calling（工具调用）
 运行：pip install openai；DEEPSEEK_API_KEY 换成你的 key
 """
 import json

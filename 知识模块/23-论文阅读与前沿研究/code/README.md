@@ -1,4 +1,4 @@
-# LoRA 复现实验（配套 04-专家/08 章）
+# LoRA 复现实验（配套 23 模块 01 章）
 
 > 复现论文：LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., ICLR 2022)
 > 复现原则：**先 1:1 复刻，再谈改进**（环境/数据/超参/评估四锁死）
@@ -11,7 +11,7 @@
 
 ## 复现步骤
 1. 用 `reproduce_lora.py` 理解 LoRA 核心机制（单机可跑，无需 GPU）
-2. 在真实模型上复现：`pip install peft transformers`，用 PEFT 加载 LoRA 微调一个 8B 模型（参照 03-高级/02 章流程）
+2. 在真实模型上复现：`pip install peft transformers`，用 PEFT 加载 LoRA 微调一个 8B 模型（参照 12 模块 02 章流程）
 3. 跑消融：把 B 零初始化改为非零 → 观察训练是否崩溃，理解"为什么 B 必须为零"
 4. 写复现报告（用 `paper_template.md`），表格对比：论文 vs 我的复现
 

@@ -1,4 +1,4 @@
-"""02-中级 · 第 1 章配套代码：ResNet18 迁移学习猫狗分类
+"""08 模块 01 章配套代码：ResNet18 迁移学习猫狗分类
 运行前准备：
   - pip install torch torchvision
   - 数据目录结构：

@@ -1,7 +1,7 @@
-# 01 · Transformer 原理与从零实现
+# 02 · Transformer 原理与从零实现
 
 > **本章目标**：完全吃透 Transformer 每个组件的数学与工程细节，用 nanoGPT 路线从零实现并训练一个 mini GPT（莎士比亚文本生成器），理解采样、训练与损失曲线的每一处细节
-> **前置要求**：完成中级 03 章（Transformer 架构概览）、01 初级 06 章（PyTorch 训练循环）
+> **前置要求**：完成 10 模块 01 章（Transformer 架构）+ 07 模块 02 章（PyTorch 训练循环）
 > **预计时长**：8~10 天
 > **配套代码**：`知识模块/10-Transformer与注意力机制/code/01-mini-gpt/`
 

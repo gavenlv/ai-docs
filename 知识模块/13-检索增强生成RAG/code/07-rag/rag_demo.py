@@ -1,4 +1,4 @@
-"""02-中级 · 第 7 章配套代码：完整 RAG（混合检索 + 重排 + 生成）
+"""13 模块 01 章配套代码：完整 RAG（混合检索 + 重排 + 生成）
 运行：
   pip install langchain langchain-openai langchain-community chromadb \
               sentence-transformers jieba rank_bm25 requests
