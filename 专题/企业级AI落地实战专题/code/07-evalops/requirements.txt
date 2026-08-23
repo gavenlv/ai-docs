@@ -1,0 +1,4 @@
+# 第 07 章配套代码依赖
+# 规则判定模式（eval_runner.py --mock、security_check.py、monitoring.py）纯标准库即可运行；
+# 仅 --judge 模式（LLM-as-a-Judge 真调模型）需要 openai 兼容 SDK。
+openai>=1.30.0

@@ -1,0 +1,58 @@
+# 企业规章问答与工单助手 · 服务配置（第 08 章综合项目）
+
+server:
+  host: "127.0.0.1"
+  port: 8000
+  debug: true
+  mock: true          # true = 离线假数据模式（无需 API Key）；false = 真调模型
+
+model:
+  provider: "deepseek"          # OpenAI 兼容
+  base_url: "https://api.deepseek.com"
+  api_key_env: "DEEPSEEK_API_KEY"
+  default: "deepseek-chat"
+  reasoner: "deepseek-reasoner" # 复杂推理才走（成本治理：路由策略）
+  temperature: 0.2
+  max_tokens: 1024
+  timeout_seconds: 30
+  retries: 2
+
+rag:
+  kb_path: "data/knowledge"     # 规章知识库目录（md 文件），示例见 README
+  top_k: 3                      # 检索返回条数
+  min_score: 1                  # 检索最低命中关键词数，低于则拒答转人工（不编造）
+  cache_ttl_hours: 24           # 语义缓存时长（成本治理）
+
+ticket:
+  approval_intents: ["请假", "报销", "加班", "调休"]   # 需人工审批的意图
+  auto_intents: ["咨询", "IT报障"]                     # 可自动答复/自动分派
+  assignees: {                 # 意图 → 分派对象
+    "请假": "HR 假期管理员",
+    "报销": "财务 报销审核岗",
+    "加班": "HR 考勤管理员",
+    "调休": "HR 考勤管理员",
+    "IT报障": "IT 运维值班组",
+    "咨询": "HR 咨询服务台"
+  }
+
+eval:
+  threshold_total: 0.9          # 总体通过率门禁
+  threshold_adversarial: 0.95   # 对抗样本通过率门禁
+  threshold_regression: 1.0     # 回归集通过率门禁（100%）
+  eval_set: "data/eval_set.json"
+  sample_cases: 15              # 内置示例评测条数（无文件时生成）
+
+security:
+  mask_pii: true                # 输入 PII 脱敏开关
+  log_mask_pii: true            # 日志落库前 PII 脱敏
+  domains: {                    # 角色 → 可访问数据域（越权检查）
+    "employee": ["制度问答", "工单", "个人考勤"],
+    "hr": ["制度问答", "工单", "个人考勤", "员工花名册"],
+    "admin": ["制度问答", "工单", "个人考勤", "员工花名册", "薪资数据"]
+  }
+
+observability:
+  cost_input_per_1k: 0.001      # 元/1K tokens（示例单价，假数据）
+  cost_output_per_1k: 0.002
+  alert_error_rate: 0.02        # 错误率告警阈值
+  alert_p95_latency_ms: 3000

@@ -1,0 +1,7 @@
+# 03-gateway 演示版为纯 Python 标准库实现，零第三方依赖。
+
+# 生产环境若需接入真实模型 API，请按需安装（例如）：
+#   openai>=1.0        # OpenAI / DeepSeek / Qwen 兼容接口
+#   fastapi uvicorn    # 若用框架方式托管网关 HTTP 服务（可选）
+
+# 安装：pip install -r requirements.txt

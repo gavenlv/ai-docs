@@ -1,0 +1,7 @@
+# 第 08 章综合项目依赖（Python 3.9+）
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pyyaml>=6.0
+pydantic>=2.6.0
+# 真调模型（--live）需要 openai 兼容 SDK；mock 模式不需要
+openai>=1.30.0
