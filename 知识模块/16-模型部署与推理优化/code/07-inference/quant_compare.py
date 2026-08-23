@@ -1,4 +1,4 @@
-# code/03-高级/07-inference/quant_compare.py
+# 知识模块/16-模型部署与推理优化/code/07-inference/quant_compare.py
 """FP16 vs AWQ INT4 量化：显存占用与生成质量对比。
 
 前置：

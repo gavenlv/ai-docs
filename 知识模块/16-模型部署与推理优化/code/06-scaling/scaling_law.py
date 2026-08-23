@@ -1,4 +1,4 @@
-# code/04-专家/06-scaling/scaling_law.py
+# 知识模块/16-模型部署与推理优化/code/06-scaling/scaling_law.py
 """缩放定律小实验：扫描 (参数量, 数据量) 组合，观察 val loss 的幂律下降。
 
 预期：双 log 坐标下 loss 随数据量呈近似直线；参数与数据同步放大下降更快。

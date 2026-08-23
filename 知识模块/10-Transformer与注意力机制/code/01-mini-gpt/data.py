@@ -1,4 +1,4 @@
-# code/04-专家/01-mini-gpt/data.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/data.py
 """字符级 tokenizer + 数据切分（教学用；生产用 BPE，见 02 章）。"""
 import torch
 

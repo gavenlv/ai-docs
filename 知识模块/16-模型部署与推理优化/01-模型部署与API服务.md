@@ -1,9 +1,9 @@
 # 09 · 模型部署与 API 服务
 
 > **本章目标**：掌握 FastAPI 服务化、Docker 容器化、vLLM/Ollama 本地推理、推理优化与生产监控
-> **前置要求**：完成 07~08 章（应用可运行）
+> **前置要求**：完成 13(01)、15(01) 模块（RAG 与应用开发框架）
 > **预计时长**：5~7 天
-> **配套代码**：`code/02-中级/09-deploy/`
+> **配套代码**：`知识模块/16-模型部署与推理优化/code/09-deploy/`
 
 ---
 
@@ -34,7 +34,7 @@ flowchart LR
 **为什么 FastAPI**：异步高性能（对标 Node.js 并发）、自动 OpenAPI 文档、Pydantic 类型校验、生态成熟。
 
 ```python
-# code/02-中级/09-deploy/app.py
+# 知识模块/16-模型部署与推理优化/code/09-deploy/app.py
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import joblib, numpy as np
@@ -81,7 +81,7 @@ def predict(req: PredictReq):
 ## 3. Docker 容器化
 
 ```dockerfile
-# code/02-中级/09-deploy/Dockerfile
+# 知识模块/16-模型部署与推理优化/code/09-deploy/Dockerfile
 FROM python:3.11-slim
 WORKDIR /app
 COPY requirements.txt .

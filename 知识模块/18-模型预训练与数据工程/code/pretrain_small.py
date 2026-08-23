@@ -1,4 +1,4 @@
-# code/04-专家/02-pretrain/pretrain_small.py
+# 知识模块/18-模型预训练与数据工程/code/pretrain_small.py
 """小规模预训练对比实验：原始语料 vs 去重清洗语料。
 
 目标：在小规模下（10M~100M 参数、单卡 1~3 小时）复现

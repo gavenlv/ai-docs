@@ -1,4 +1,4 @@
-# code/03-高级/03-rag-adv/compare_rag.py
+# 知识模块/13-检索增强生成RAG/code/03-rag-adv/compare_rag.py
 """基础 RAG vs 生产 RAG 对比实验（核心逻辑）。
 
 前置：pip install ragas langchain；接入你的向量库/BM25/reranker。

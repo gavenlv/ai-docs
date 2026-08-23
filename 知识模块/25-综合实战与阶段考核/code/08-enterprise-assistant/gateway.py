@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/gateway.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/gateway.py
 """网关：鉴权 / 限流 / 输入脱敏 / 注入检测（FastAPI 中间件能力）。"""
 import re
 import time

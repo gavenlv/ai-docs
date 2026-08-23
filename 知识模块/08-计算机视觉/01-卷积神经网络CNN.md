@@ -3,7 +3,7 @@
 > **本章目标**：理解 CNN 的卷积/池化原理，掌握经典网络演进，会用迁移学习做图像分类
 > **前置要求**：完成第 1 阶段（尤其 PyTorch 基础）
 > **预计时长**：4~6 天
-> **配套代码**：`code/02-中级/01-cnn/`
+> **配套代码**：`知识模块/08-计算机视觉/code/`
 
 ---
 
@@ -102,7 +102,7 @@ flowchart LR
 **迁移学习（Transfer Learning）**：用别人在 ImageNet（1400 万张图）上预训练好的模型，只换最后一层，在小数据集上微调即可获得极好效果——**图像任务第一选择**。
 
 ```python
-# code/02-中级/01-cnn/transfer_learning.py
+# 知识模块/08-计算机视觉/code/transfer_learning.py
 import torch
 import torch.nn as nn
 import torchvision
@@ -161,7 +161,7 @@ print("模型已保存 catdog_resnet18.pt")
 
 **预期输出**（5 epoch 小数据）：训练准确率 0.98~1.00，验证集 0.95+。对比从零训练（同样 5 epoch 只有 ~0.85）：**迁移学习在小数据上完胜**。
 
-**完整代码含验证**：`code/02-中级/01-cnn/transfer_learning.py`。
+**完整代码含验证**：`知识模块/08-计算机视觉/code/transfer_learning.py`。
 
 ---
 

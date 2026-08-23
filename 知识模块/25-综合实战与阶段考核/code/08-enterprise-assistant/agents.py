@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/agents.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/agents.py
 """三个子 Agent：售前 / 售后（带工具+人工审批）/ 内部知识。"""
 from retrieval import hybrid_retrieve
 

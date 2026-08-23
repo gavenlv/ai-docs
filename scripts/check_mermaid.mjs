@@ -32,7 +32,7 @@ const failures = [];
 
 for (const file of mdFiles) {
   const content = fs.readFileSync(file, "utf8");
-  const blocks = [...content.matchAll(/```mermaid\n([\s\S]*?)```/g)];
+  const blocks = [...content.matchAll(/```mermaid\r?\n([\s\S]*?)```/g)];
   for (let i = 0; i < blocks.length; i++) {
     total++;
     const code = blocks[i][1];

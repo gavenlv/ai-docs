@@ -1,4 +1,4 @@
-# code/04-专家/01-mini-gpt/sample.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/sample.py
 """用训练好的 checkpoint 采样生成，对比不同 temperature / top-k / top-p。"""
 import sys
 import torch

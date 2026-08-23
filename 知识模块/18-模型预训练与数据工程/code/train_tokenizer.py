@@ -1,4 +1,4 @@
-# code/04-专家/02-pretrain/train_tokenizer.py
+# 知识模块/18-模型预训练与数据工程/code/train_tokenizer.py
 """训练自己的 BPE tokenizer（byte 级，中文友好）。
 
 前置：pip install tokenizers

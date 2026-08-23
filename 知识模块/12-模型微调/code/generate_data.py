@@ -1,4 +1,4 @@
-# code/03-高级/02-finetune-adv/generate_data.py
+# 知识模块/12-模型微调/code/generate_data.py
 """Self-Instruct 风格扩数据：种子数据 → 大模型生成同风格样本 → 去重 → 抽检。
 
 使用前：pip install openai；把 sk-xxx 换成你的 Key。

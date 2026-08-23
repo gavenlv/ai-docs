@@ -1,4 +1,4 @@
-# code/04-专家/04-alignment/dpo_train.py
+# 知识模块/20-模型对齐RLHF/code/dpo_train.py
 """SFT -> DPO 对比实验（TRL 框架，小模型 QLoRA 可跑）。
 
 前置：pip install trl datasets transformers accelerate peft

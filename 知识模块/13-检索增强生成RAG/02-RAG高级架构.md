@@ -1,9 +1,9 @@
 # 03 · RAG 高级架构
 
 > **本章目标**：掌握生产级 RAG 全套优化：混合检索、Rerank、查询改写、父子分块、GraphRAG、Agentic RAG 与系统化评估
-> **前置要求**：完成 02-中级 07 章（RAG 基础）
+> **前置要求**：完成 01 章（RAG 基础）
 > **预计时长**：6~8 天
-> **配套代码**：`code/03-高级/03-rag-adv/`
+> **配套代码**：`知识模块/13-检索增强生成RAG/code/03-rag-adv/`
 
 ---
 
@@ -49,7 +49,7 @@ flowchart TD
 用户查询常常太短/太口语/有歧义，直接检索效果差。**用 LLM 改写查询**：
 
 ```python
-# code/03-高级/03-rag-adv/query_expansion.py
+# 知识模块/13-检索增强生成RAG/code/03-rag-adv/query_expansion.py
 from openai import OpenAI
 
 client = OpenAI(api_key="sk-xxx", base_url="https://api.deepseek.com")
@@ -179,7 +179,7 @@ flowchart TD
 ## 8. 实操：基础 RAG vs 生产 RAG 对比实验
 
 ```python
-# code/03-高级/03-rag-adv/compare_rag.py（核心逻辑）
+# 知识模块/13-检索增强生成RAG/code/03-rag-adv/compare_rag.py（核心逻辑）
 # 对比两种架构在相同 30 题评估集上的指标
 from ragas import evaluate
 from ragas.metrics import faithfulness, answer_relevancy, context_precision

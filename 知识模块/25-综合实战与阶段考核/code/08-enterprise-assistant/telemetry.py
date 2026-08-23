@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/telemetry.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/telemetry.py
 """全链路埋点：Langfuse 上报（自托管）。结构同 05 章自建版，仅改上报端。"""
 import os
 import time

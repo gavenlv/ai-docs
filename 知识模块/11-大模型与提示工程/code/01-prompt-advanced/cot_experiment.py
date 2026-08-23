@@ -1,4 +1,4 @@
-# code/03-高级/01-prompt-advanced/cot_experiment.py
+# 知识模块/11-大模型与提示工程/code/01-prompt-advanced/cot_experiment.py
 """数学推理 CoT 对比实验：Zero-shot vs CoT vs Self-Consistency。
 
 预期（DeepSeek 类模型）：Zero-shot ~50%，CoT ~80%，Self-Consistency ~90%。

@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/retrieval.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/retrieval.py
 """混合检索：稠密(Milvus) + 稀疏(BM25) 双路召回 + RRF 融合 + cross-encoder 重排。"""
 import heapq
 

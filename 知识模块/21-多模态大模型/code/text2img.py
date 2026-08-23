@@ -1,4 +1,4 @@
-# code/04-专家/05-multimodal/text2img.py
+# 知识模块/21-多模态大模型/code/text2img.py
 """文生图应用示例：调用图像生成 API（兼容 OpenAI images 风格）。
 
 也可对接本地 Stable Diffusion：POST /sdapi/v1/txt2img（AUTOMATIC1111）。

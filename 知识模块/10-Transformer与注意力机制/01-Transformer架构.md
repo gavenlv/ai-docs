@@ -3,7 +3,7 @@
 > **本章目标**：透彻理解自注意力、多头注意力、位置编码，掌握 BERT 与 GPT 的架构差异，能跑通 Hugging Face 下游任务
 > **前置要求**：完成 01~02 章
 > **预计时长**：5~7 天
-> **配套代码**：`code/02-中级/03-transformer/`
+> **配套代码**：`知识模块/10-Transformer与注意力机制/code/03-transformer/`
 
 ---
 
@@ -134,7 +134,7 @@ flowchart LR
 ## 5. 实操：Hugging Face 用 BERT 做情感分类
 
 ```python
-# code/02-中级/03-transformer/bert_sentiment.py
+# 知识模块/10-Transformer与注意力机制/code/03-transformer/bert_sentiment.py
 from datasets import load_dataset
 from transformers import (
     AutoTokenizer, AutoModelForSequenceClassification,

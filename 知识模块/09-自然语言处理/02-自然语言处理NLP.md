@@ -3,7 +3,7 @@
 > **本章目标**：掌握 NLP 任务地图、中文处理流程、Embedding 与检索，能独立搭建语义检索 pipeline
 > **前置要求**：完成 01~03 章
 > **预计时长**：4~6 天
-> **配套代码**：`code/02-中级/04-nlp/`
+> **配套代码**：`知识模块/09-自然语言处理/code/04-nlp/`
 
 ---
 
@@ -87,7 +87,7 @@ flowchart LR
 ## 4. 实操：语义检索 pipeline（问答系统底座）
 
 ```python
-# code/02-中级/04-nlp/semantic_search.py
+# 知识模块/09-自然语言处理/code/04-nlp/semantic_search.py
 # 依赖: pip install sentence-transformers faiss-cpu
 from sentence_transformers import SentenceTransformer
 import numpy as np, faiss
@@ -122,7 +122,7 @@ for i, s in zip(idxs[0], scores[0]):
 
 **要点**：①向量要**归一化**（余弦 vs 内积）；②`bge` 类中文模型查询时建议加指令前缀 `为这个句子生成表示以用于检索相关文章：`；③faiss 是生产级向量库，HNSW 支持百万级。
 
-**完整代码**：`code/02-中级/04-nlp/semantic_search.py`
+**完整代码**：`知识模块/09-自然语言处理/code/04-nlp/semantic_search.py`
 
 ---
 

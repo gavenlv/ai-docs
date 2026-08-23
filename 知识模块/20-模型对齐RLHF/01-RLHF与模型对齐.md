@@ -3,7 +3,7 @@
 > **本章目标**：深入理解"对齐"（Alignment）——从为什么需要对齐，到 RLHF 全流程（SFT→奖励模型→PPO）的数学直觉，再到 DPO 的闭式解与工程实践，动手完成 SFT vs DPO 对比实验
 > **前置要求**：完成 02 章（微调基础，DPO 概念见高级 02 章）
 > **预计时长**：6~8 天
-> **配套代码**：`code/04-专家/04-alignment/`
+> **配套代码**：`知识模块/20-模型对齐RLHF/code/`
 
 ---
 
@@ -183,13 +183,13 @@ flowchart LR
 
 ## 6. 实操：SFT vs DPO 对比实验
 
-> 配套代码：`code/04-专家/04-alignment/`（`dpo_train.py` / `build_preference.py`）
+> 配套代码：`知识模块/20-模型对齐RLHF/code/`（`dpo_train.py` / `build_preference.py`）
 > 用 TRL（Hugging Face）在 7B 上做，显存不够可用 1B 模型 + QLoRA
 
 ### 6.1 构建偏好数据（RLAIF 风格演示）
 
 ```python
-# code/04-专家/04-alignment/build_preference.py（核心逻辑）
+# 知识模块/20-模型对齐RLHF/code/build_preference.py（核心逻辑）
 # 对同一 prompt 生成多个回答 → 用强模型（Judge）排序 → 得到偏好对
 from openai import OpenAI
 client = OpenAI(base_url="https://api.deepseek.com", api_key="sk-xxx")
@@ -211,7 +211,7 @@ def build_pair(prompt, n=4):
 ### 6.2 DPO 训练
 
 ```python
-# code/04-专家/04-alignment/dpo_train.py（核心逻辑）
+# 知识模块/20-模型对齐RLHF/code/dpo_train.py（核心逻辑）
 from datasets import load_dataset
 from trl import DPOTrainer, SFTTrainer
 from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -338,4 +338,4 @@ A. RM→SFT→PPO　　B. SFT→RM→PPO　　C. PPO→SFT→RM　　D. SFT→PP
 - **对齐是平衡术**：有用 vs 安全 vs 无害（对齐税），永远配红队测试与安全回归。
 - 下一章进入 **05-多模态大模型**：CLIP、VLM 架构、Diffusion——从"会读字"到"会看图、会画画"。
 
-**本章配套代码**：`code/04-专家/04-alignment/`（build_preference.py / dpo_train.py）
+**本章配套代码**：`知识模块/20-模型对齐RLHF/code/`（build_preference.py / dpo_train.py）

@@ -1,4 +1,4 @@
-# code/04-专家/01-mini-gpt/train.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/train.py
 """训练 mini GPT：warmup + cosine 学习率 + 梯度裁剪 + train/val 监控。
 
 运行：python train.py <语料.txt>（无参时用莎士比亚样例或任意文本）

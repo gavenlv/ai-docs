@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/router.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/router.py
 """意图分类路由：规则层零成本拦截 → 小模型兜底。"""
 from openai import OpenAI
 

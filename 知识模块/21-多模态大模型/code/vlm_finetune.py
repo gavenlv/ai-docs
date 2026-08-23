@@ -1,4 +1,4 @@
-# code/04-专家/05-multimodal/vlm_finetune.py
+# 知识模块/21-多模态大模型/code/vlm_finetune.py
 """LLaVA 类 VLM 图文问答微调（LoRA）+ 推理示例。
 
 前置：pip install transformers peft accelerate datasets pillow

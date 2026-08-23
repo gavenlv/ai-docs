@@ -3,7 +3,7 @@
 > **本章目标**：完全吃透 Transformer 每个组件的数学与工程细节，用 nanoGPT 路线从零实现并训练一个 mini GPT（莎士比亚文本生成器），理解采样、训练与损失曲线的每一处细节
 > **前置要求**：完成中级 03 章（Transformer 架构概览）、01 初级 06 章（PyTorch 训练循环）
 > **预计时长**：8~10 天
-> **配套代码**：`code/04-专家/01-mini-gpt/`
+> **配套代码**：`知识模块/10-Transformer与注意力机制/code/01-mini-gpt/`
 
 ---
 
@@ -141,13 +141,13 @@ LLaMA:  FFN(x) = SwiGLU(x) = (xW₁·σ(xW₁)) ⊙ xW₃) · W₂   # 3 个矩�
 
 ## 3. 实操：从零实现 mini GPT（nanoGPT 路线）
 
-> 完整代码：`code/04-专家/01-mini-gpt/`（`model.py` / `train.py` / `sample.py`）
+> 完整代码：`知识模块/10-Transformer与注意力机制/code/01-mini-gpt/`（`model.py` / `train.py` / `sample.py`）
 > 数据：莎士比亚《麦克白》文本（或任意 1MB 中文语料）
 
 ### 3.1 数据与 Tokenizer（字符级，够用且直观）
 
 ```python
-# code/04-专家/01-mini-gpt/data.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/data.py
 import torch
 
 def build_vocab(text: str):
@@ -169,7 +169,7 @@ def decode(ids, itos):
 ### 3.2 模型：一个可运行的 GPT 全实现
 
 ```python
-# code/04-专家/01-mini-gpt/model.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/model.py
 import torch
 import torch.nn as nn
 from torch.nn import functional as F
@@ -295,7 +295,7 @@ class GPT(nn.Module):
 ### 3.3 训练：损失曲线与学习率
 
 ```python
-# code/04-专家/01-mini-gpt/train.py（核心片段）
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/train.py（核心片段）
 # 超参：n_layer=4, n_head=4, n_embd=128, block_size=128, batch=32
 # 目标：~2000 步后 train_loss 从 ~4.5 降到 ~1.5 以下
 
@@ -337,7 +337,7 @@ for step in range(max_steps):
 ### 3.4 采样：temperature / top-k / top-p
 
 ```python
-# code/04-专家/01-mini-gpt/sample.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/sample.py
 from model import GPT, GPTConfig
 from data import decode, encode
 
@@ -482,4 +482,4 @@ Attention(Q,K,V) = softmax(QKᵀ/√d_k)·V
 - **训练口诀**：warmup + cosine + clip + AdamW = 稳定的从零训练。
 - 下一章进入 **02-大模型预训练与数据工程**：数据清洗、去重、BPE tokenizer、预训练超参。
 
-**本章配套代码**：`code/04-专家/01-mini-gpt/`（data.py / model.py / train.py / sample.py）
+**本章配套代码**：`知识模块/10-Transformer与注意力机制/code/01-mini-gpt/`（data.py / model.py / train.py / sample.py）

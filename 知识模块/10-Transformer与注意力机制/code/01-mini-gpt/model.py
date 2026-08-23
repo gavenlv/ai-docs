@@ -1,4 +1,4 @@
-# code/04-专家/01-mini-gpt/model.py
+# 知识模块/10-Transformer与注意力机制/code/01-mini-gpt/model.py
 """一个可运行的 mini GPT：Pre-LN + 因果多头注意力 + GELU FFN + 自回归采样。"""
 import torch
 import torch.nn as nn

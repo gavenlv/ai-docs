@@ -1,4 +1,4 @@
-# code/04-专家/03-distributed/ds_train.py
+# 知识模块/19-分布式训练/code/ds_train.py
 """DeepSpeed ZeRO 多卡微调入口。
 
 前置：pip install deepspeed

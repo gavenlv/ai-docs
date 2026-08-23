@@ -1,4 +1,4 @@
-# code/03-高级/06-vectordb/filter_bench.py
+# 知识模块/14-向量数据库与检索系统/code/filter_bench.py
 """pre-filter vs post-filter 对比实验。
 
 场景：10 万向量，每条带 year 标量（2015~2025），

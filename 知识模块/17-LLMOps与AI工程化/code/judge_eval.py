@@ -1,4 +1,4 @@
-# code/03-高级/05-llmops/judge_eval.py
+# 知识模块/17-LLMOps与AI工程化/code/judge_eval.py
 """LLM-as-a-Judge：对黄金集批量打分并输出回归报告。
 
 使用前：pip install openai

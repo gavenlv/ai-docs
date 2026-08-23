@@ -1,4 +1,4 @@
-# code/03-高级/08-enterprise-assistant/judge.py
+# 知识模块/25-综合实战与阶段考核/code/08-enterprise-assistant/judge.py
 """LLM-as-a-Judge 回归：500 条黄金集打分 + 与上次基线对比，CI 门槛。"""
 import json
 import os

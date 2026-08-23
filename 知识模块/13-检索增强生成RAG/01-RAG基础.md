@@ -3,7 +3,7 @@
 > **本章目标**：吃透 RAG 全链路，掌握 Chunking 策略、向量库选型、检索优化与评估，能构建企业级知识库问答
 > **前置要求**：完成 04 章（NLP 语义检索）+ 06 章（选型认知）
 > **预计时长**：5~7 天
-> **配套代码**：`code/02-中级/07-rag/`
+> **配套代码**：`知识模块/13-检索增强生成RAG/code/07-rag/`
 
 ---
 
@@ -133,7 +133,7 @@ prompt = f"""你是企业制度助手。请**只根据以下资料**回答，资
 ## 5. 实操：完整 RAG 知识库问答
 
 ```python
-# code/02-中级/07-rag/rag_demo.py
+# 知识模块/13-检索增强生成RAG/code/07-rag/rag_demo.py
 # 依赖: pip install langchain langchain-openai chromadb sentence-transformers
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
@@ -170,7 +170,7 @@ answer = llm.invoke(prompt.format(context=context, question=question))
 print(answer.content)
 ```
 
-**完整代码（含重排与混合检索）**：`code/02-中级/07-rag/rag_demo.py`
+**完整代码（含重排与混合检索）**：`知识模块/13-检索增强生成RAG/code/07-rag/rag_demo.py`
 
 ---
 

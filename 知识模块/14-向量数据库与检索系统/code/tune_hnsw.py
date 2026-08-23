@@ -1,4 +1,4 @@
-# code/03-高级/06-vectordb/tune_hnsw.py
+# 知识模块/14-向量数据库与检索系统/code/tune_hnsw.py
 """HNSW 参数扫描：efSearch 从 16→256，观察"延迟 vs 召回率"曲线。
 
 在业务延迟上限内选择召回率最高的 efSearch 值。

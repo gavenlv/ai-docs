@@ -1,4 +1,4 @@
-# code/03-高级/04-agents/pipeline_agents.py
+# 知识模块/15-AI应用开发与智能体/code/04-agents/pipeline_agents.py
 """研究 -> 写作 -> 审查 三 Agent 流水线（含问题回改循环）。
 
 前置：pip install langgraph langchain-openai langchain-core

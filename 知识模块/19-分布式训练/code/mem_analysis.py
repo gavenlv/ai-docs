@@ -1,4 +1,4 @@
-# code/04-专家/03-distributed/mem_analysis.py
+# 知识模块/19-分布式训练/code/mem_analysis.py
 """显存/吞吐对比实验：DDP vs ZeRO-2 vs ZeRO-2+Offload。
 
 方法：每种配置启动一次训练，用 torch.cuda.max_memory_allocated()

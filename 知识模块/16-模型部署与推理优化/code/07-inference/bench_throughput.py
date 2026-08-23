@@ -1,4 +1,4 @@
-# code/03-高级/07-inference/bench_throughput.py
+# 知识模块/16-模型部署与推理优化/code/07-inference/bench_throughput.py
 """vLLM vs transformers 吞吐对比（同一模型、同一批请求）。
 
 前置：

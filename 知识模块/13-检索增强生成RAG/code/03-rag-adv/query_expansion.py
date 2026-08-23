@@ -1,4 +1,4 @@
-# code/03-高级/03-rag-adv/query_expansion.py
+# 知识模块/13-检索增强生成RAG/code/03-rag-adv/query_expansion.py
 """查询改写：Multi-Query（多角度改写）+ HyDE（假设答案检索）。
 
 使用前：pip install openai；把 sk-xxx 换成你的 Key。

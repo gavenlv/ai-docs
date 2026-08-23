@@ -1,4 +1,4 @@
-# code/03-高级/02-finetune-adv/evaluate.py
+# 知识模块/12-模型微调/code/evaluate.py
 """微调评测骨架：领域任务集 + 通用能力集 双维度对比。
 
 对比三组：基座 / 全参 / LoRA，输出表格。

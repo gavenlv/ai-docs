@@ -1,4 +1,4 @@
-# code/04-专家/04-alignment/build_preference.py
+# 知识模块/20-模型对齐RLHF/code/build_preference.py
 """RLAIF 风格偏好数据构建：生成多回答 -> 强模型排序 -> chosen/rejected 对。
 
 前置：pip install openai；把 sk-xxx 换成你的 Key。

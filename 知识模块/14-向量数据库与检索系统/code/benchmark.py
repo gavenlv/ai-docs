@@ -1,4 +1,4 @@
-# code/03-高级/06-vectordb/benchmark.py
+# 知识模块/14-向量数据库与检索系统/code/benchmark.py
 """100 万向量：FLAT / HNSW / IVF-PQ 三索引的召回率与延迟对比。
 
 前置：

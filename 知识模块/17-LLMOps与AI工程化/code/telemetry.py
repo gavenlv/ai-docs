@@ -1,4 +1,4 @@
-# code/03-高级/05-llmops/telemetry.py
+# 知识模块/17-LLMOps与AI工程化/code/telemetry.py
 """最小可观测性：把每次请求的 Trace 写入本地 JSONL。
 
 生产建议：自建埋点先跑通数据格式，之后迁移到 Langfuse/LangSmith 时

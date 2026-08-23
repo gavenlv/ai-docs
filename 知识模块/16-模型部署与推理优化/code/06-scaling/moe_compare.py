@@ -1,4 +1,4 @@
-# code/04-专家/06-scaling/moe_compare.py
+# 知识模块/16-模型部署与推理优化/code/06-scaling/moe_compare.py
 """MoE 风格 vs Dense 小模型对比实验。
 
 设计：相同激活参数预算下

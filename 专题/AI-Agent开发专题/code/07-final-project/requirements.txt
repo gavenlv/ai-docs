@@ -1,0 +1,8 @@
+# 专题/AI-Agent开发专题/code/07-final-project/requirements.txt
+# 企业知识助手 Agent 运行依赖
+# 复用前 6 章代码的依赖已包含在 openai / pydantic 中（02 章 mcp 未用到可不装）
+openai>=1.30.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.6.0
+requests>=2.31.0

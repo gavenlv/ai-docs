@@ -3,7 +3,7 @@
 > **本章目标**：把 LLM 应用从"能跑"变成"能上线、能长期维护"，掌握评估、可观测性、成本优化、数据飞轮与安全工程
 > **前置要求**：完成 01~04 章，已有一个能运行的 LLM 应用
 > **预计时长**：4~5 天
-> **配套代码**：`code/03-高级/05-llmops/`
+> **配套代码**：`知识模块/17-LLMOps与AI工程化/code/`
 
 ---
 
@@ -229,7 +229,7 @@ flowchart TD
 
 ## 8. 实操：搭建评估 + 监控 + 回归测试
 
-> 配套代码：`code/03-高级/05-llmops/`
+> 配套代码：`知识模块/17-LLMOps与AI工程化/code/`
 > - `judge_eval.py` —— LLM-as-a-Judge 评估器 + 黄金集回归
 > - `router.py` —— 模型路由（小模型先行）
 > - `telemetry.py` —— 手动埋点 Trace（自建版）
@@ -237,7 +237,7 @@ flowchart TD
 ### 8.1 代码 1：LLM-as-a-Judge 评估器
 
 ```python
-# code/03-高级/05-llmops/judge_eval.py
+# 知识模块/17-LLMOps与AI工程化/code/judge_eval.py
 """LLM-as-a-Judge：对黄金集批量打分并输出回归报告。"""
 import json
 from openai import OpenAI
@@ -300,7 +300,7 @@ if __name__ == "__main__":
 ### 8.2 代码 2：模型路由（小模型先行）
 
 ```python
-# code/03-高级/05-llmops/router.py
+# 知识模块/17-LLMOps与AI工程化/code/router.py
 """模型路由：简单任务走小模型，复杂任务走大模型，平均成本降 60%+。"""
 from openai import OpenAI
 
@@ -339,7 +339,7 @@ if __name__ == "__main__":
 ### 8.3 代码 3：自建最小 Trace 埋点
 
 ```python
-# code/03-高级/05-llmops/telemetry.py
+# 知识模块/17-LLMOps与AI工程化/code/telemetry.py
 """最小可观测性：把每次请求的 Trace 写入本地 JSONL，未来可接 Langfuse/LangSmith。"""
 import json
 import time
@@ -506,4 +506,4 @@ A. 直接打分  B. 两两对比  C. 参考对照  D. 语法树解析
 - **数据飞轮是长期竞争力**：反馈 → 归因 → 修复 → 回归，形成周迭代闭环。
 - 下一章进入**06-向量数据库与检索系统**，深入 HNSW/IVF/PQ 检索原理，为生产级 RAG 打好地基。
 
-**本章配套代码**：`code/03-高级/05-llmops/`（judge_eval.py / router.py / telemetry.py）
+**本章配套代码**：`知识模块/17-LLMOps与AI工程化/code/`（judge_eval.py / router.py / telemetry.py）

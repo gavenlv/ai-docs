@@ -1,4 +1,4 @@
-# code/03-高级/04-agents/research_agent.py
+# 知识模块/15-AI应用开发与智能体/code/04-agents/research_agent.py
 """研究助手：草稿 -> 人工确认(interrupt) -> 修改 -> 确认 的 LangGraph 示例。
 
 前置：pip install langgraph langchain-openai langchain-core
